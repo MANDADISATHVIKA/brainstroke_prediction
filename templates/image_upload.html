@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MRI Upload</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="form-card">
+    <h2>Upload MRI Image</h2>
+
+    <form method="post" enctype="multipart/form-data">
+        <div class="form-group">
+            <label>Select MRI Image</label>
+            <input type="file" name="image" accept="image/*" required>
+        </div>
+
+        <button type="submit">Predict</button>
+    </form>
+
+    <a href="/dashboard">Back to Dashboard</a>
+</div>
+
+</body>
+</html>

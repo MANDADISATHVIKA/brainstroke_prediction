@@ -1,0 +1,191 @@
+/* ================= RESET ================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* ================= BODY & BACKGROUND ================= */
+
+body {
+    min-height: 100vh;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: url("https://images.stockcake.com/public/6/d/e/6dec0d2b-f7a6-4a87-b37e-d7632c522b7e/digital-brain-technology-stockcake.jpg") no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* Dark overlay */
+
+body::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.65);
+    z-index: 0;
+}
+
+
+/* ================= FORM CARD ================= */
+
+.form-card {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 420px;
+    background: rgba(0, 0, 0, 0.78);
+    padding: 30px 28px;
+    border-radius: 14px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.8);
+}
+
+
+/* ================= HEADINGS ================= */
+
+.form-card h2 {
+    text-align: center;
+    color: #00eaff;
+    margin-bottom: 22px;
+    font-size: 1.9rem;
+    letter-spacing: 0.5px;
+    text-shadow: 0 0 6px rgba(0, 255, 255, 0.6);
+}
+
+
+/* ================= FORM GROUP ================= */
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 14px;
+}
+
+.form-group label {
+    color: #ccefff;
+    font-size: 0.95rem;
+    margin-bottom: 4px;
+}
+
+
+/* ================= INPUTS & SELECT ================= */
+
+.form-group input,
+.form-group select {
+    padding: 10px 12px;
+    border-radius: 6px;
+    border: 1px solid #00eaff;
+    background: rgba(255, 255, 255, 0.15);
+    color: #ffffff;
+    font-size: 1rem;
+    outline: none;
+}
+
+
+/* Focus */
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #00ffff;
+    box-shadow: 0 0 10px rgba(0, 255, 255, 0.6);
+}
+
+
+/* ================= DROPDOWN FIX (IMPORTANT) ================= */
+
+select {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-color: rgba(255, 255, 255, 0.15);
+    color: #ffffff;
+}
+
+
+/* Dropdown list background */
+
+select option {
+    background-color: #0f172a;
+    /* dark background */
+    color: #ffffff;
+    /* white text */
+}
+
+
+/* Hover / selected option */
+
+select option:hover,
+select option:checked {
+    background-color: #00eaff;
+    color: #000000;
+}
+
+
+/* ================= BUTTON ================= */
+
+button {
+    width: 100%;
+    margin-top: 10px;
+    padding: 12px;
+    background: linear-gradient(45deg, #00c6ff, #0072ff);
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 16px rgba(0, 255, 255, 0.85);
+}
+
+
+/* ================= LINKS ================= */
+
+.form-card a {
+    display: block;
+    text-align: center;
+    margin-top: 14px;
+    color: #00eaff;
+    text-decoration: none;
+    font-size: 0.95rem;
+}
+
+.form-card a:hover {
+    text-shadow: 0 0 6px #00ffff;
+}
+
+
+/* ================= RESULT BOX ================= */
+
+.result-box {
+    text-align: center;
+    color: #00ffea;
+    font-size: 1.4rem;
+}
+
+.result-box .prob {
+    margin-top: 8px;
+    font-size: 1.1rem;
+    color: #ffffff;
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 480px) {
+    .form-card {
+        margin: 20px;
+        padding: 22px;
+    }
+    .form-card h2 {
+        font-size: 1.6rem;
+    }
+}
